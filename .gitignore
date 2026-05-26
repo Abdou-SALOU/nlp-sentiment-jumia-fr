@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data brutes volumineuses (à régénérer via scraping)
+data/raw/*.csv
+data/raw/*.json
+data/raw/*.html
+!data/raw/.gitkeep
+
+# Modèles entraînés (volumineux)
+models/*.joblib
+models/*.pt
+models/*.bin
+models/*.safetensors
+models/checkpoint-*/
+!models/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs Hugging Face Trainer
+logs/
+results/
+runs/
+wandb/
