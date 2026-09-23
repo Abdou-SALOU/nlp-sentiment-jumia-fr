@@ -4,6 +4,12 @@
 > **Année :** 2025-2026
 > **Groupe :** Abdou SALOU ABDOU · Kamara MACIRÉ · Nouredine SAWADOGO
 
+> **En bref :** projet d'équipe (3 personnes) qui classe le sentiment d'avis Google Play en français sur des applications marocaines (banques, télécoms, livraison, e-commerce) et compare 4 approches, du One-Hot au fine-tuning de CamemBERT.
+>
+> **Ma contribution (Abdou SALOU ABDOU) :** collecte des avis (scraping), préparation des données et analyse exploratoire · **Portfolio :** [abdou-salou.github.io](https://abdou-salou.github.io/fr)
+
+![Nombre d'avis et répartition des sentiments par application](figures/distribution_par_app.png)
+
 ---
 
 ## Objectif
